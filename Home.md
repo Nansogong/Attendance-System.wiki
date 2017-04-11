@@ -1,4 +1,3 @@
 Welcome to the Attendance-System wiki!
 ===
-
-- [[meeting minutes template|mm-emplate]
+- [[Meeting Minutes Template|Meeting-Minutes-Template]]
