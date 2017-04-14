@@ -5,3 +5,6 @@ List
 
 ### 2017-04-12 ###
 - [[Process Method 발표자료 회의(kor) |2017-04-12-PPT-About-Process-Method]]
+
+### 2017-04-13 ###
+- [[Scale Up 회의날 정하기 회의(kor) |2017-04-13-When-Do-We-Meet]]
