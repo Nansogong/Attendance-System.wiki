@@ -17,6 +17,7 @@ Agenda
 |생각해온 기능 공유하기 | 50 mins | Everyone |
 |기능 정하기 | 60 mins | Everyone|
 |Project Charter 만들기 | 40 mins | Everyone |
+
 Decisions
 ---
 | Decision Made | Impact | Action Required |
