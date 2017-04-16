@@ -2,7 +2,8 @@ List
 ---
 ### 2017-04-01 ###
 - [[아이디어 변경 회의(kor)|2017-04-01-Changing-Idea-Kor]]
-
+### 2017-04-09 ###
+- [[방법론 정하기 (kor) |2017-04-09-Which-procoess-fitable-for-our-team]]
 ### 2017-04-11 ###
 - [[스케일업 요소 찾기(kor) |2017-04-11-What-is-the-factor-about-scaling-up]]
 ### 2017-04-12 ###
