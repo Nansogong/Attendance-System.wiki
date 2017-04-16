@@ -2,6 +2,10 @@ List
 ---
 ### 2017-04-01 ###
 - [[아이디어 변경 회의(kor)|2017-04-01-Changing-Idea-Kor]]
+### 2017-04-03 ###
+- [[Roleplaying: Stakeholder와 미팅|2017-04-03-meeting-with-stakeholder]]
+- [[Stakeholder와 미팅 후 개발자끼리 회의|2017-04-03-meeting-after-stakeholder-meeting]]
+- [[Roleplaying: Stakeholder와 협상|2017-04-03-negotiation-meeting-with-stakeholder]]
 ### 2017-04-04 ###
 - [[프로젝트 차터 만들기 회의(kor)|2017-04-04-Make-Project-Charter]]
 ### 2017-04-05 ###
