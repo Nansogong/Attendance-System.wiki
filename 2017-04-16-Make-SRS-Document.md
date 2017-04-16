@@ -35,4 +35,5 @@ Closed Actions
 | Action | Who |  When | Status or Comment |
 | ---- | ---- | ---- | ----- |
 |SRS문서 만들기 전에 문서 차터 읽어오기| Everyone| 16.April.2017| - |
+|Wiki에 기존 Meeting Minutes Migration하기| 16.April.2017| - |
 
