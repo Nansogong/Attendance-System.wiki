@@ -1,7 +1,8 @@
-Meeting Minutes
-==
+아이디어 정하기 회의
+===
+
 Logistics
----
+----
 - 날짜 : 2017.04.01
 - 시간 : 11:00 ~ 13:00
 - 진행자: 한진수
@@ -9,11 +10,35 @@ Logistics
 - 준비할 것: 아이디어 1~2개씩 생각해보기
 - 목적: 예전에 회의로 결정된 아이디어와 비교하고 교체할지 말지 결정하기
 
-해야할 이야기
---
-1. 아이디어 공유하기
-1. 현재의 아이디어와 비교하기
-1. 결정하기
+Agenda
+---
+| Agenda Item | Time | Presenter|
+| ---- |--- |---|
+| 아이디어 공유하기|60 mins|everyone|
+| 현재의 아이디어와 비교하기|30 mins| everyone|
+| 결정하기|30 mins|everyone|
+
+
+Decisions
+---
+| Decision Made | Impact | Action Required |
+| --- | --- | ---|
+|Decide team topic “Class attendance Reservation Web service” (출석예약 서비스를 팀프로젝트의 주제로 정했다.)|We focus on the duration of the project and related ERICA| Consider the needs of customers using this service and we think what important functions. |
+|Next Meeting | SeoMinKyu absence so read meeting doc. | 2017.04.03 19:00 offline meeting|
+
+Open Actions
+---
+| Action | Who | Due Date |
+| --- | --- | ---|
+|Consider the needs of stackholder | Everyone | 2017.04.03 |
+|Think what important functions | Everyone | 2017.04.03|
+
+Closed Actions
+---
+| Action | Who |  When | Status or Comment |
+| ---- | ---- | ---- | ----- |
+|아이디어 생각해오기|Everyone|01.April.2017|-|
+
 
 아이디어 공유
 -----
@@ -175,8 +200,3 @@ Logistics
 	- 서버
 		- 웹서버 하나 돌리고
 		- 디비 돌리고
-
-
-
-
-
