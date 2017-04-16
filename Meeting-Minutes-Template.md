@@ -25,8 +25,8 @@ Decisions
 
 Open Actions
 ---
-| Action | Who | Due Date |
-| --- | --- | ---|
+| Action | Who | Due Date | Status or Comment |
+| --- | --- | ---| ---- |
 ||||
 
 Closed Actions
