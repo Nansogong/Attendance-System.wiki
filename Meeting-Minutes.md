@@ -3,6 +3,8 @@ List
 ### 2017-04-01 ###
 - [[아이디어 변경 회의(kor)|2017-04-01-Changing-Idea-Kor]]
 
+### 2017-04-11 ###
+- [[스케일업 요소 찾기(kor) |2017-04-11-What-is-the-factor-about-scaling-up]]
 ### 2017-04-12 ###
 - [[Process Method 발표자료 회의(kor) |2017-04-12-PPT-About-Process-Method]]
 
