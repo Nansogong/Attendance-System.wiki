@@ -17,3 +17,9 @@ Meeting Minutes
 ---
 - [[Meeting Minutes List|Meeting-Minutes]]
 - [[Meeting Minutes Template|Meeting-Minutes-Template]]
+
+Labs (실습)
+----
+- Use Cases
+   - [Use Case Diagram](https://drive.google.com/file/d/0BxUxhglXZH7qWXBibGZjUXJsTDA/view?usp=sharing)
+   - [Fully Dressed Format](https://docs.google.com/document/d/17cNDVKysRFf3dDQjf0HzpzsdV2mCFSRqwZzLOvYWf-A/edit)
