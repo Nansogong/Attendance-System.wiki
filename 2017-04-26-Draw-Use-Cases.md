@@ -25,13 +25,13 @@ Decisions
 | Decision Made | Impact | Action Required |
 | --- | --- | ---|
 |일정관리는 깃헙을 최대한 활용하자| issue과  project를 사용| - |
-|29.April.2017 날에 한다 | - | 모두가 되지않아 시간을 조율해야한다 |
+|29.April.2017 날에 한다 | - | 모두가 모일 수 없어서 시간을 조율해야한다 |
 
 Open Actions
 ---
 | Action | Who | Due Date | Status or Comment |
 | --- | --- | ---| ---- |
-|회의시간을 조율하기 |Everyone| 27.April.2017 | 메신저로 조율하기 |
+|회의시간을 조율하기 |Everyone| 27.April.2017 | - |
 
 Closed Actions
 ---
