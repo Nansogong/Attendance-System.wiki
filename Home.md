@@ -20,6 +20,8 @@ Meeting Minutes
 
 Labs (실습)
 ----
+- 30.April.2017
+   - Fully Dressed Use Cases assignment is in SRS
 - Use Cases
    - [Use Case Diagram](https://drive.google.com/file/d/0BxUxhglXZH7qWXBibGZjUXJsTDA/view?usp=sharing)
    - [Fully Dressed Format](https://docs.google.com/document/d/17cNDVKysRFf3dDQjf0HzpzsdV2mCFSRqwZzLOvYWf-A/edit)
