@@ -34,11 +34,13 @@ Open Actions
 ---
 | Action | Who | Due Date | Status or Comment |
 | --- | --- | ---| ---- |
-|원격 페어프로그래밍 자료 조사|Everyone|||
-|유닛 테스트 자료 조사|Everyone|||
+|원격 페어프로그래밍 자료 조사|Everyone||[link](https://github.com/Nansogong/Attendance-System/issues/7)|
+|유닛 테스트 자료 조사|Everyone||[link](https://github.com/Nansogong/Attendance-System/issues/6)|
+|서버 스키마 만들기|Everyone|04.May.2017|[link](https://github.com/Nansogong/Attendance-System/issues/9)|
+|서버 환경 구성|Everyone|04.May.2017|[link](https://github.com/Nansogong/Attendance-System/issues/8)|
 
 Closed Actions
 ---
 | Action | Who |  When | Status or Comment |
 | ---- | ---- | ---- | ----- |
-|회의시간을 조율하기|Everyone|회의 전까지|30.April.2017|
+|회의시간을 조율하기|Everyone|회의 전까지|30.April.2017 [issue1](https://github.com/Nansogong/Attendance-System/issues/1)|
