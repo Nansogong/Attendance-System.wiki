@@ -11,3 +11,9 @@
 - Preconditions: 그전에 기본적으로 깔아야하는 컨디션이 있을 수도 있기에 포함하였다.
 - Post-condition: 결과는 당연히 기록해야하기 때문이 두었다.
 - Trigger: 액션을 일으키는 요소기에 포함하였다.
+- Main success scenario(Basic flow): 우리가 생각하는 기본적인 시나리오는 당연히 적어야하므로 포함하였다.
+- Extensions(Alternative flows): 예외상황을 고려해보고 기록하기위해서 포함하였다.
+- Special requirements: 우리가 합의된 특이 정보를 적기위해서 포함하였다.
+- Technology and data variations list: 개발자의 측면에서 바라보는 관점에 대한 고민을 남기기위해 포함하였다.
+- Frequency of occurrence: 이 기능이 얼마나 빈번하지 알기 위해서 포함했다.
+- Miscellaneous: 다른 요소에 대한 고려가 필요하므로 포함했다.
