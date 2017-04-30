@@ -29,13 +29,13 @@ Decisions
 | --- | --- | ---|
 |Class Diagram은 손으로 그리고 옮기기|시간을 줄일 수 있다|칠판에 그리기|
 |다음 회의까지 원격 페어 프로그래밍과 Unit Test 방법 조사하기|-|페어프로그램 / Unit Test 자료 조사|
-
+|03.May.2017 회의|-|-|
 Open Actions
 ---
 | Action | Who | Due Date | Status or Comment |
 | --- | --- | ---| ---- |
-|원격 페어프로그래밍 자료 조사|Everyone||[link](https://github.com/Nansogong/Attendance-System/issues/7)|
-|유닛 테스트 자료 조사|Everyone||[link](https://github.com/Nansogong/Attendance-System/issues/6)|
+|원격 페어프로그래밍 자료 조사|Everyone|03.May.2017|[link](https://github.com/Nansogong/Attendance-System/issues/7)|
+|유닛 테스트 자료 조사|Everyone|03.May.2017|[link](https://github.com/Nansogong/Attendance-System/issues/6)|
 |서버 스키마 만들기|Everyone|04.May.2017|[link](https://github.com/Nansogong/Attendance-System/issues/9)|
 |서버 환경 구성|Everyone|04.May.2017|[link](https://github.com/Nansogong/Attendance-System/issues/8)|
 
