@@ -30,6 +30,7 @@ Decisions
 |Class Diagram은 손으로 그리고 옮기기|시간을 줄일 수 있다|칠판에 그리기|
 |다음 회의까지 원격 페어 프로그래밍과 Unit Test 방법 조사하기|-|페어프로그램 / Unit Test 자료 조사|
 |03.May.2017 회의|-|-|
+
 Open Actions
 ---
 | Action | Who | Due Date | Status or Comment |
