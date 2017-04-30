@@ -44,8 +44,8 @@ Closed Actions
 ---
 | Action | Who |  When | Status or Comment |
 | ---- | ---- | ---- | ----- |
-|회의시간을 조율하기|Everyone|회의 전까지|30.April.2017 [issue1](https://github.com/Nansogong/Attendance-System/issues/1)|
-|Fully Dressed Use Cases 만들기||[link](https://github.com/Nansogong/Attendance-System/issues/2)|
-|Fully Dressed Use Cases를 SRS에 반영하기||[link](https://github.com/Nansogong/Attendance-System/issues/3)|
-|Use Cases를 SRS에 반영하기 github에 업로드하기||[link](https://github.com/Nansogong/Attendance-System/issues/4)|
-|UML 만들기||[link](https://github.com/Nansogong/Attendance-System/issues/5)|
+|회의시간을 조율하기|Everyone|회의 전까지|[link](https://github.com/Nansogong/Attendance-System/issues/1)|
+|Fully Dressed Use Cases 만들기|Everyone|30.April.2017|[link](https://github.com/Nansogong/Attendance-System/issues/2)|
+|Fully Dressed Use Cases를 SRS에 반영하기|Everyone|30.April.2017|[link](https://github.com/Nansogong/Attendance-System/issues/3)|
+|Use Cases를 SRS에 반영하기 github에 업로드하기|Everyone|30.April.2017|[link](https://github.com/Nansogong/Attendance-System/issues/4)|
+|UML 만들기|Everyone|30.April.2017|[link](https://github.com/Nansogong/Attendance-System/issues/5)|
