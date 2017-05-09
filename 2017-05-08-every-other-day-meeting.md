@@ -14,7 +14,7 @@ Agenda
 ---
 | item | Agenda Item | Time | Presenter|
 | --- | ---- |--- |---|
-| 1| 각자의 일 공유하기 25 mins | Everyone |
+| 1| 각자의 일 공유하기 | 25 mins | Everyone |
 | 2| 다음 회의 날짜 정하기 | 5 mins | Everyone |
 
 
