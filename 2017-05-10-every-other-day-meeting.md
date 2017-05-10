@@ -34,7 +34,7 @@ Open Actions
 ---
 | Action | Who | Due Date | Status or Comment |
 | --- | --- | ---| ---- |
-|DB 수정 사항 고치기|12.May.2017| - |
+|DB 수정 사항 고치기| 한진수 |12.May.2017| [link](https://github.com/Nansogong/Attendance-System/issues/26) |
 
 Closed Actions
 ---
