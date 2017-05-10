@@ -53,6 +53,6 @@ Issues
 5. 회원탈퇴에 대해서
 6. profile URL 하나로 통일 or _P, _S, _T로 나누는가
 7. excel 내용 어디까지 보이도록?
-
+- rest API로 써야하는가
 Opinions
 ====
