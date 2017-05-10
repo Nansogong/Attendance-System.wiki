@@ -41,6 +41,8 @@ Closed Actions
 ---
 | Action | Who |  When | Status or Comment |
 | ---- | ---- | ---- | ----- |
+| URL을 위한 페이지 구성 정리 | 남현실,신수용 | 09.May.2017 | - |
+| 무엇을 먼저 할 것인지 정하기 | 남현실,신수용 | 09.May.2017 | - |
 
 
 Issues
