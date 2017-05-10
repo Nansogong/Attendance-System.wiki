@@ -28,7 +28,7 @@ Decisions
 | 회원탈퇴, TA 페이지 뷰, 교수->교수 권한 부여 기능은 Scope에 벗어나는 내용이다. 따라서 나중에 이야기하는 것으로한다. | - | - |
 | Profile URL은 합치는 것으로 한다. | - | - |
 | Restful로 URL 디자인한다. | - | - |
-| DB는 lecture_name추가, phone_num 삭제 student_lecture에서 승인 체크 여부 필드 생성해야한다. | - | -  |
+| DB는 lecture_name추가, phone_num 삭제 student_lecture에서 승인 체크 여부 필드 생성해야한다. | - | open action으로 만들기  |
 
 Open Actions
 ---
