@@ -25,7 +25,7 @@ Decisions
 ---
 | Decision Made | Impact | Action Required |
 | --- | --- | ---|
-| 다음 회의 때 login, register기능 만들고 url설계 하기 | - |
+| 다음 회의 때 login, register기능 만들고 url설계 하기 | - | - |
 | 다음 회의는 11.May.2017 | - | - |
 
 Open Actions
