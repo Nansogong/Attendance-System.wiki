@@ -33,9 +33,9 @@ Open Actions
 | Action | Who | Due Date | Status or Comment |
 | --- | --- | ---| ---- |
 | schema 읽고 이해하기| 남현실,신수용 | - |
-| URL설계하기 | 남현실,신수용 | 10.May.2017| PairProgramming |
-| login 기능 만들기 | 남현실,신수용 | 10.May.2017| PairProgramming |
-| register 기능 만들기 | 남현실,신수용 | 10.May.2017| PairProgramming |
+| URL설계하기 | 남현실,신수용 | 11.May.2017| PairProgramming |
+| login 기능 만들기 | 남현실,신수용 | 11.May.2017| PairProgramming |
+| register 기능 만들기 | 남현실,신수용 | 11.May.2017| PairProgramming |
 
 Closed Actions
 ---
