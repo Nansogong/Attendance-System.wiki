@@ -26,16 +26,16 @@ Decisions
 | Decision Made | Impact | Action Required |
 | --- | --- | ---|
 | 다음 회의 때 login, register기능 만들고 url설계 하기 | - | - |
-| 다음 회의는 11.May.2017 | - | - |
+| 다음 회의는 12.May.2017 | - | - |
 
 Open Actions
 ---
 | Action | Who | Due Date | Status or Comment |
 | --- | --- | ---| ---- |
 | schema 읽고 이해하기| 남현실,신수용 | - |
-| URL설계하기 | 남현실,신수용 | 11.May.2017| PairProgramming |
-| login 기능 만들기 | 남현실,신수용 | 11.May.2017| PairProgramming |
-| register 기능 만들기 | 남현실,신수용 | 11.May.2017| PairProgramming |
+| URL설계하기 | 남현실,신수용 | 12.May.2017| PairProgramming |
+| login 기능 만들기 | 남현실,신수용 | 12.May.2017| PairProgramming |
+| register 기능 만들기 | 남현실,신수용 | 12.May.2017| PairProgramming |
 
 Closed Actions
 ---
