@@ -50,7 +50,8 @@ EXCEL로 내보내기 페이지가 어떤식으로 작동이 될 것인가
 
 Opinions
 ====
-/login							로그인 페이지
+로그인 페이지 : /login
+							로그인 페이지
 /login/get						로그인 확인
 /register						가입 페이지
 /register/post						가입
