@@ -50,22 +50,21 @@ EXCEL로 내보내기 페이지가 어떤식으로 작동이 될 것인가
 
 Opinions
 ====
-로그인 페이지 : /login
-							로그인 페이지
-/login/get						로그인 확인
-/register						가입 페이지
-/register/post						가입
-/lectures						강의 리스트 페이지
-/lectures/create					강의 등록 페이지
-/lectures/create/post				        강의 등록
-/users/%user_ID%					유저 프로필 페이지
-/users/%user_ID%/edit	                		유저 프로필 수정 페이지
-/users/%user_ID%/edit/put		         	유저 프로필 수정
-/lectures/%lecture_ID%/%user_ID%        		강의 페이지
-/lectures/%lecture_ID%/accepts		                학생 승인 페이지
-/lectures/%lecture_ID%/accepts/put	                학생 승인
-/accept							교수의 교수 승인 페이지
-/accept/put						교수의 교수 승인
-/admin							관리자 페이지
-/admin/accept						관리자의 교수 승인 페이지
-/admin/accept/put					관리자의 교수 승인
+- 로그인 페이지 : /login
+- 로그인 확인 : /login/get	
+- 가입 페이지 : /register
+- 가입 : /register/post
+- 강의 리스트 페이지 : /lectures
+- 강의 등록 페이지 : /lectures/create
+- 강의 등록 : /lectures/create/post
+- 유저 프로필 페이지 : /users/%user_ID%
+- 유저 프로필 수정 페이지 : /users/%user_ID%/edit
+- 유저 프로필 수정 : /users/%user_ID%/edit/put
+- 강의 페이지 : /lectures/%lecture_ID%/%user_ID% 
+- 학생 승인 페이지 : /lectures/%lecture_ID%/accepts
+- 학생 승인 : /lectures/%lecture_ID%/accepts/put
+- 교수의 교수 승인 페이지 : /accept	
+- 교수의 교수 승인 : /accept/put
+- 관리자 페이지 : /admin
+- 관리자의 교수 승인 페이지 : /admin/accept
+- 관리자의 교수 승인 : /admin/accept/put
