@@ -46,7 +46,8 @@ Closed Actions
 
 Issues
 ====
-EXCEL로 내보내기 페이지가 어떤식으로 작동이 될 것인가
+- EXCEL로 내보내기 페이지가 어떤식으로 작동이 될 것인가
+- Front-end 와 페이지, url 디자인에 대해 서로의 생각을 말하고 합의하기
 
 Opinions
 ====
