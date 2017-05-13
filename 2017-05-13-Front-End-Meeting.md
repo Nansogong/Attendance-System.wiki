@@ -49,7 +49,6 @@ Issues
 - 회원등록에서 Lab-ID 스피너 활용
 - 로그인 css article layout활용 해야되나?
 - 회원가입 css 아이디중복체크 css적용 논란
-- main page css 버튼 가로로 처리
 
 
 Opinions
