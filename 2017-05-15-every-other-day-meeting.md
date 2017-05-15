@@ -28,10 +28,10 @@ Open Actions
 ---
 | Action | Who | Due Date | Status or Comment |
 | --- | --- | ---| ---- |
-| 테스트 케이스 만드는 법 찾아보기 | 남현실, 신수용, 한진수 | 15.May.2017 | - |
-| 테스크 케이스 프레임워크 푸시하기  | 한진수 |  15.May.2017 | - |
-| 테스크 케이스 만들기  | 남현실, 신수용, 한진수 |  15.May.2017 | - |
-| Maria DB 셋팅하기 | 서민규, 이재승 | 15.May.2017 | - |
+| 테스트 케이스 만드는 법 찾아보기 | 남현실, 신수용, 한진수 | 15.May.2017 | [link](https://github.com/Nansogong/Attendance-System/issues/36) |
+| 테스크 케이스 프레임워크 푸시하기  | 한진수 |  15.May.2017 | [link](https://github.com/Nansogong/Attendance-System/issues/37) |
+| 테스크 케이스 만들기  | 남현실, 신수용, 한진수 |  15.May.2017 | [link](https://github.com/Nansogong/Attendance-System/issues/39)|
+| Maria DB 셋팅하기 | 서민규, 이재승 | 15.May.2017 | [link](https://github.com/Nansogong/Attendance-System/issues/38) |
 
 Closed Actions
 ---
