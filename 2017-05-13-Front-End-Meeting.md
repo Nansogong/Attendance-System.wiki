@@ -15,9 +15,9 @@ Agenda
 | item | Agenda Item | Time | Presenter|
 | --- | ---- |--- |---|
 | 1| 오늘 할 일 정리 | 10mins | 서민규,이재승 |
-| 2| 메인 페이지 레이아웃 구성 | 120mins | 서민규,이재승 |
-| 3| 로그인 페이지 UI 구성 | 30mins | 서민규,이재승 |
-| 4| 회원가입 페이지 UI 구성 | 50mins | 서민규,이재승 |
+| 2| 메인 페이지 레이아웃 구성 | 120 mins | 서민규,이재승 |
+| 3| 로그인 페이지 UI 구성 | 30 mins | 서민규,이재승 |
+| 4| 회원가입 페이지 UI 구성 | 50 mins | 서민규,이재승 |
 
 
 
@@ -32,8 +32,9 @@ Open Actions
 ---
 | Action | Who | Due Date | Status or Comment |
 | --- | --- | ---| ---- |
-| Flask 공부| 서민규,이재승 | 15.May.2017 | PairProgramming |
-| Back-End와 협의 | 서민규,이재승 | 15.May.2017 | PairProgramming |
+| MySQL 설치 및 세팅 | 서민규,이재승 | 15.May.2017 | Each PC |
+| Sphinx 설치 및 세팅 | 서민규,이재승 | 15.May.2017 | Each PC |
+| Selenium 설치 및 세팅 | 서민규,이재승 | 15.May.2017 | Each PC |
 
 Closed Actions
 ---
