@@ -29,7 +29,7 @@ Open Actions
 ---
 | Action | Who | Due Date | Status or Comment |
 | --- | --- | ---| ---- |
-| context를 유지하면서 dependency를 끊는 방법을 찾아보기| 신수용, 한진수 | 16.May.2017| [link]( https://github.com/Nansogong/Attendance-System/issues/41)|
+| context를 유지하면서 dependency를 끊는 방법을 찾아보기| 신수용, 한진수 | 16.May.2017| [link]( https://github.com/Nansogong/Attendance-System/issues/40)|
 
 Closed Actions
 ---
