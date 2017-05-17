@@ -6,7 +6,7 @@ Logistics
 - date: 17.May.2017
 - time: 13:00~13:20
 - facilitator: 한진수
-- attendees: 서민규, 신수용, 이재승, 한진수
+- attendees: 남현실, 서민규, 신수용, 이재승, 한진수
 - Please Bring/Read: 
 - Meeting Purpose: 이슈 공유
 
