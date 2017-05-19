@@ -54,4 +54,7 @@ List
 - [[격일 미팅|2017-05-17-every-other-day-meeting]]
 - [[Front-End Meeting|2017-05-17-Front-End-Meeting]]
 ### 2017-05-18 ###
+- [[실습 과제 회의| 2017-05-18-lab-assignment-meeting]]
 - [[Back-End Meeting|2017-05-18-Back-End-Meeting]]
+### 2017-05-19 ###
+- [[격일 미팅|2017-05-19-every-other-day-meeting]]
