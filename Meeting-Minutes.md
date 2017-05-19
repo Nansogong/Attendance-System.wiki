@@ -52,3 +52,5 @@ List
 - [[Back-End Meeting|2017-05-16-Back-End-Meeting]]
 ### 2017-05-17 ###
 - [[격일 미팅|2017-05-17-every-other-day-meeting]]
+### 2017-05-18 ###
+- [[Back-End Meeting|2017-05-18-Back-End-Meeting]]
