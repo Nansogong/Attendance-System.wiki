@@ -31,7 +31,7 @@ Open Actions
 ---
 | Action | Who | Due Date | Status or Comment |
 | --- | --- | ---| ---- |
-| register 기능, testcase 만들기 | 남현실, 신수용 | 19.May.2017| (https://github.com/Nansogong/Attendance-System/issues/20) |
+| register 기능, testcase 만들기 | 남현실, 신수용 | 19.May.2017| [link](https://github.com/Nansogong/Attendance-System/issues/20) |
 
 Closed Actions
 ---
