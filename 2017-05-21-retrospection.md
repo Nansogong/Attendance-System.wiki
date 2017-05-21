@@ -6,8 +6,8 @@ Logistics
 - date: 21.May.2017
 - time: 11:00 ~ 13:00
 - facilitator: 한진수
-- attendees: 남현실, 서민규, 신수용, 이재승, 한진수
-- Please Bring/Read: -
+- attendees: 남현실, 서민규, 이재승, 한진수
+- Please Bring/Read: 신수용 읽어볼 것
 - Meeting Purpose: 스코프 회고
 
 Agenda
