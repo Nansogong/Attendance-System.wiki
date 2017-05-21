@@ -62,3 +62,5 @@ List
 - [[Back-End Meeting|2017-05-19-Back-End-Meeting]]
 ### 2017-05-20 ###
 - [[Back-End Meeting|2017-05-20-Back-End-Meeting]]
+### 2017-05-21 ###
+- [[Scope 회고|2017-05-21-retrospection]]
