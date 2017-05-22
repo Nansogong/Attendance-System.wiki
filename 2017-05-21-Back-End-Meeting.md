@@ -22,7 +22,7 @@ Decisions
 ---
 | Decision Made | Impact | Action Required |
 | --- | --- | ---|
-| 다음회의는 2017.05.21 19:00 | - | - |
+| 다음회의는 2017.05.22 23:00 | - | - |
 | 다음회의에서는 create_lecture 기능 만들기 | - | - |
 
 
