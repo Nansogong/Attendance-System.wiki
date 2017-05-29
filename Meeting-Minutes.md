@@ -65,8 +65,11 @@ List
 ### 2017-05-21 ###
 - [[Scope 회고|2017-05-21-retrospection]]
 - [[Back-End Meeting|2017-05-21-Back-End-Meeting]]
+### 2017-05-23 ###
+- [[Back-End Meeting|2017-05-23-Back-End-Meeting]]
 ### 2017-05-24 ###
 - [[격일 회의|2017-05-24-every-other-day-meeting]]
+- [[Back-End Meeting|2017-05-24-Back-End-Meeting]]
 ### 2017-05-26 ###
 - [[디자인 모델 그리기|2017-05-26-modeling]]
 ### 2017-05-28 ###
