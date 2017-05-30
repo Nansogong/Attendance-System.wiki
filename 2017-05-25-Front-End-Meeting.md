@@ -3,7 +3,7 @@ Front-End Meeting
 
 Logistics
 ----
-- date: 23.May.2017
+- date: 25.May.2017
 - time: 13:00~14:20
 - facilitator: -
 - attendees: 서민규, 이재승
