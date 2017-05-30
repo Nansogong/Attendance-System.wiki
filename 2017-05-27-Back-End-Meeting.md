@@ -5,7 +5,7 @@ Logistics
 ----
 - date: 27.May.2017
 - time: 19:00~21:30
-- facilitator:
+- facilitator: 신수용
 - attendees: 남현실, 신수용
 - Please Bring/Read:
 - Meeting Purpose: admin login, accept_professor 작성
@@ -16,7 +16,7 @@ Agenda
 | --- | ---- |--- |---|
 | 1 | lecture_day 수정 | 20 mins | Everyone |
 | 2 | admin login test추가 | 40 mins | Everyone |
-| 3 | admin login 작성 | 30 ,i | Everyone |
+| 3 | admin login 작성 | 30 mins | Everyone |
 | 4 | accept_professor test추가 | 1 hour | Everyone |
 
 
