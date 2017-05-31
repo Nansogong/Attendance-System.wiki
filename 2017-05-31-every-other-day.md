@@ -52,7 +52,7 @@ Closed Actions
 
 이재승
 - 할일: fetch_students_in_lecture, fetch_student_attendance_in_lecture, 자바스크립트 테스트
-- 한일:
+- 한일: 자바스크립트를 통한 TDD 시도
 
 서민규
 - 할일: accept 교수용 javascript 작성
