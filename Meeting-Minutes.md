@@ -76,3 +76,5 @@ List
 - [[Back-End Meeting|2017-05-27-Back-End-Meeting]]
 ### 2017-05-28 ###
 - [[발표자료 만들기|2017-05-28-make-presentation]]
+### 2017-05-31 ###
+- [[격일 회의|2017-05-31-every-other-day]]
