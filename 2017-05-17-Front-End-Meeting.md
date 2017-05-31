@@ -29,10 +29,10 @@ Open Actions
 ---
 | Action | Who | Due Date | Status or Comment |
 | --- | --- | ---| ---- |
-| UI Css 수정하기 | 서민규, 이재승 | 17.May.2017 | |
-| Login Page URL Binding | 서민규, 이재승 | 17.May.2017 | |
-| Mysql DB연동하기 | 서민규, 이재승 | 17.May.2017 | |
-| 프로그램 운영흐름 이해하기 | 서민규, 이재승 | 17.May.2017 | |
+| UI Css 수정하기 | 서민규, 이재승 | 19.May.2017 | |
+| Login Page URL Binding | 서민규, 이재승 | 19.May.2017 | |
+| Mysql DB연동하기 | 서민규, 이재승 | 19.May.2017 | |
+| 프로그램 운영흐름 이해하기 | 서민규, 이재승 | 19.May.2017 | |
 
 
 Closed Actions
