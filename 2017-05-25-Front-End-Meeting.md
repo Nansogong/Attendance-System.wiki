@@ -38,10 +38,10 @@ Closed Actions
 ---
 | Action | Who |  When | Status or Comment |
 | ---- | ---- | ---- | ----- |
-| admin_login 페이지 만듦 | 서민규, 이재승 | 17.May.2017 | |
-| admin_main 페이지 만듦 | 서민규, 이재승 | 17.May.2017 | |
-| admin_approve 페이지 만듦 | 서민규, 이재승 | 17.May.2017 | |
-| base.html 템플릿으로 상속받는 형식으로 코드 바꿈 | 서민규, 이재승 | 17.May.2017 | |
+| admin_login 페이지 만듦 | 서민규, 이재승 | 23.May.2017 | |
+| admin_main 페이지 만듦 | 서민규, 이재승 | 23.May.2017 | |
+| admin_approve 페이지 만듦 | 서민규, 이재승 | 23.May.2017 | |
+| base.html 템플릿으로 상속받는 형식으로 코드 바꿈 | 서민규, 이재승 | 23.May.2017 | |
 
 
 
