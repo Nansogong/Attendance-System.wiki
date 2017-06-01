@@ -33,7 +33,7 @@ Closed Actions
 ---
 | Action | Who |  When | Status or Comment |
 | ---- | ---- | ---- | ----- |
-|세션문제| 한진수 |31.May.2017| [link](https://github.com/Nansogong/Attendance-System/issues/66)|
+|develop server 오류 수정 | 한진수 |31.May.2017| [link](https://github.com/Nansogong/Attendance-System/issues/66)|
 
 회의내용
 ---
