@@ -44,6 +44,7 @@ Closed Actions
 - list를 api로 전달 하던 professor list를 website로 옮기고 수정함
 - 요번 학기에 개설된 강의를 보여주는 search_lecture get, 학생이 강의를 신청하는 api apply_lecture post 기능 구현
 - 로그인한 교수님의 요번학기에 개설한 강의를 신청한 학생 리스트를 보여주는 accept_student get, 그 학생들을 accept, reject 해주는 accept_student post 기능 구현
+
 issue:
 - search_lecture에 접근할 수 있는 권한을 학생과 학생인 TA에게 주어야하는데 TA를 학생 타입으로 바꿔 주는 것은 TBD(현재 scope에 어긋남) -> 우선 학생에게만 줌
 - accept_student에서도 접근할 수 있는 권한을 교수와 그 교수님의 TA에게 주어야하는데 TA가 어느 교수님의 TA인지 저장해주는 TA db 없음 -> 우선 교수에게만 줌
@@ -54,6 +55,7 @@ issue:
 - 함수 스켈레톤을 테스팅하려고 짜논것은 있지만 찾아보는데 시간이걸려 실질적인 결과는 없음
 - 교수단으로 너무 크게 잡아서 branch 잘못 짬 -> outdate되있음 
   => 에러 안날정도만 짜서 커밋,머지 ->좀 더 작은 task단으로 branch 짜서 진행 중
+
 issue: 
 - jquery을 같이 쓸려면 script를 계속 달아줘야하는데 이걸 처음부터 base.html 을 extends안하고 다 짠다음에 나중에 한꺼번에 병합하자로 진행 중이었음 -> 오버헤드
 
@@ -61,6 +63,7 @@ issue:
 한일:
 - 코드리뷰
 - login단의 login, register버튼에 binding
+
 issue:
 - 코드리뷰를 하는데 base.html이 있었던게 다른 코드에도 똑같이 있음 -> 가독성 떨어지고 base.html이 제대로 쓰이지 않음
 - register, login binding x, 다른 버튼들도 폼만 만들어짐
@@ -78,6 +81,7 @@ website.py에서 route를 accept professor로 변경
 한진수
 한일:
 - 코드리뷰
+
 issue:
 - 피피티 조금씩 만들기 
 - 시간을 얼마나 쏟아보냈는지를 피피티에 써야 한다 -> front-end 커밋 부족
