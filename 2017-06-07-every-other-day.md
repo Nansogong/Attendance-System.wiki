@@ -28,8 +28,8 @@ Open Actions
 ---
 | Action | Who | Due Date | Status or Comment |
 | --- | --- | ---| ---- |
-| 자신이 그렸던 model draw.io로 그리기 | everyone | 08.June.2017 | api부분은 같이 진행 |
-| 각자 프로젝트에 투자한 시간 생각해오기 | everyone | 09.June.2017 | - |
+| 자신이 그렸던 model draw.io로 그리기 | everyone | 08.June.2017 | api부분은 같이 진행 [link](https://github.com/Nansogong/Attendance-System/issues/81)|
+| 각자 프로젝트에 투자한 시간 생각해오기 | everyone | 09.June.2017 | [link](https://github.com/Nansogong/Attendance-System/issues/82) |
 
 Closed Actions
 ---
