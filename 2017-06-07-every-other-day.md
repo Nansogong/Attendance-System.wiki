@@ -40,6 +40,7 @@ Closed Actions
 회의내용
 ---
 남현실
+
 한일:
 - list를 api로 전달 하던 professor list를 website로 옮기고 수정함
 - 요번 학기에 개설된 강의를 보여주는 search_lecture get, 학생이 강의를 신청하는 api apply_lecture post 기능 구현
@@ -50,6 +51,7 @@ issue:
 - accept_student에서도 접근할 수 있는 권한을 교수와 그 교수님의 TA에게 주어야하는데 TA가 어느 교수님의 TA인지 저장해주는 TA db 없음 -> 우선 교수에게만 줌
 
 이재승
+
 한일:
 - lecture 만들때 수업 일수에 따라서 어느요일,언제 시작하는 가에 대한 폼을 한번 만들어줄 것인지 두번 만들어 줄것인지 -> jinga로 뿌려주는 법, jquery 찾아봄
 - 함수 스켈레톤을 테스팅하려고 짜논것은 있지만 찾아보는데 시간이걸려 실질적인 결과는 없음
@@ -60,6 +62,7 @@ issue:
 - jquery을 같이 쓸려면 script를 계속 달아줘야하는데 이걸 처음부터 base.html 을 extends안하고 다 짠다음에 나중에 한꺼번에 병합하자로 진행 중이었음 -> 오버헤드
 
 신수용
+
 한일:
 - 코드리뷰
 - login단의 login, register버튼에 binding
@@ -72,6 +75,7 @@ issue:
 - url이나 form이 back-end와 합의가 된 부분이 잘 안지켜지고 있는 것 같음
 
 서민규
+
 한일:
 - branch 마감
 - accept professor와 js.html html 버튼 수정해서 js로 받아오고 그거에따라 html수정에 의해test_website에 에러가 생겨 테스트 수정
@@ -79,6 +83,7 @@ website.py에서 route를 accept professor로 변경
 - accept admin도 이것에 맞춰 json으로 만듦
 
 한진수
+
 한일:
 - 코드리뷰
 
