@@ -46,5 +46,5 @@ Closed Actions
 
 
 - Issue
-	- Source tree에서 Feacture Merge가 충돌나서 충돌을 해결해야했다.
+	- Source tree에서 Feature Merge가 충돌나서 충돌을 해결해야했다.
 	- UI CSS 수정할때 기존에 썻던 CSS 페이지를 비우고 부트스트랩 CSS에서 반응형 layout 코드를 적용하였다.
