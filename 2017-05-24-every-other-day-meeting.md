@@ -56,5 +56,5 @@ Closed Actions
 ### 한 일 ###
 - create_lecture 만들음
 - 테스트케이스랑 기능 만들음
-- 다시 합쳐보니 assertion error나서 다시 손바야할듯
+- 다시 합쳐보니 assertion error나서 다시 손봐야할듯
 
