@@ -41,18 +41,18 @@ Closed Actions
 
 ### Front-End ####
 #### 한 일 
-1. login url과 연결 
-1. DB 연결 완료하기
-1. UI CSS 수정
+- login url과 연결 
+- DB 연결 완료하기
+- UI CSS 수정
 
 #### 할 일
-1. admin page부터 개발하기
+- admin page부터 개발하기
 
 
 ### Back-End
 
 #### 한 일
-1. 회원가입
+- 회원가입
 
 #### 할 일
-1. Front-End 개발이 수월하도록 주소 먼저 뚫어주기
+- Front-End 개발이 수월하도록 주소 먼저 뚫어주기
