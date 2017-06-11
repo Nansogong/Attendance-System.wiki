@@ -69,7 +69,7 @@ List
 - [[Scope 회고|2017-05-21-retrospection]]
 - [[Back-End Meeting|2017-05-21-Back-End-Meeting]]
 ### 2017-05-22 ###
-- [[격일 회의 & 디자인 모델 그리기|2017-05-23-every other day meeting & design modeling meeting]]
+- [[격일 회의 & 디자인 모델 그리기|2017-05-22-every other day meeting & design modeling meeting]]
 ### 2017-05-23 ###
 - [[Back-End Meeting|2017-05-23-Back-End-Meeting]]
 ### 2017-05-24 ###
