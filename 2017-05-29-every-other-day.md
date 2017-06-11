@@ -3,7 +3,7 @@
 
 Logistics
 ----
-- date: 02.June.2017
+- date: 29.May.2017
 - time: 19:30 ~ 20:30
 - facilitator: 한진수
 - attendees: 남현실, 서민규, 신수용, 이재승, 한진수
