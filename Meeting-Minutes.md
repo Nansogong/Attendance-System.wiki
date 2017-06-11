@@ -81,7 +81,6 @@ List
 - [[디자인 모델 그리기|2017-05-26-modeling]]
 ### 2017-05-27 ###
 - [[Back-End Meeting|2017-05-27-Back-End-Meeting]]
-### 2017-05-27 ###
 - [[Front-End-Meeting|2017-05-27-Front-End-Meeting]]
 ### 2017-05-28 ###
 - [[발표자료 만들기|2017-05-28-make-presentation]]
